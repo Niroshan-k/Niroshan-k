@@ -1,11 +1,9 @@
+<img src="nk.png" border="1" style="border-radius: 50px;" alt="name"/>
 <table border="0" width="100%">
   <tr>
-    <td width="35%" align="center" valign="middle">
-      <img src="giphy.gif" width="260px" style="border-radius: 12px;" alt="Cyberpunk"/>
-    </td>
-    <td width="65%" valign="middle">
+    <td valign="middle">
       <h1><code>>_ NIROSHAN K.</code></h1>
-      <h3><code>// ML Engineer · C++ · Python</code></h3>
+      <h3><code>// ML Engineer · C++ · Python | Art & Music</code></h3>
       <p><em>Building systems where mathematics meets markets.</em></p>
       <a href="https://www.linkedin.com/in/niroshan-k">
         <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
