@@ -1,20 +1,17 @@
 <img src="nk.png" border="1" style="border-radius: 50px;" alt="name"/>
-<table border="0" width="100%">
-  <tr>
-    <td valign="middle">
-      <h1><code>>_ NIROSHAN K.</code></h1>
-      <h3><code>// ML Engineer · C++ · Python | Art & Music</code></h3>
-      <p><em>Building systems where mathematics meets markets.</em></p>
-      <a href="https://www.linkedin.com/in/niroshan-k">
-        <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
-      </a>
-      &nbsp;
-      <a href="mailto:lakshanniroshan822@gmail.com">
-        <img src="https://img.shields.io/badge/Email-Send_Packet-EA4335?style=for-the-badge&logo=gmail" alt="Email">
-      </a>
-    </td>
-  </tr>
-</table>
+
+<div valign="middle">
+  <h1><code>>_ NIROSHAN K.</code></h1>
+  <h3><code>// ML Engineer · C++ · Python | Art & Music</code></h3>
+  <p><em>Building systems where mathematics meets markets.</em></p>
+  <a href="https://www.linkedin.com/in/niroshan-k">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
+  &nbsp;
+  <a href="mailto:lakshanniroshan822@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Send_Packet-EA4335?style=for-the-badge&logo=gmail" alt="Email">
+  </a>
+</div>
 
 ---
 ```diff
