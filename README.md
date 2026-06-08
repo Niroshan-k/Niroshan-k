@@ -1,7 +1,19 @@
 <img src="nk.png" border="1" style="border-radius: 50px;" alt="name"/>
 
+```diff
+┌──[SYS.USER_01]-[~]-[main]                                                 
+└─> niroshan.exe
+
+Niroshan 1.12.9 (tags/v3.12.6:a4a2d2b, dec 9 2001, 20:11:23) [MSC v.1940 64 bit (AMD64)] on win32
+Building systems where mathematics meets markets.
+>>> exit()
+
+┌──[SYS.USER_01]-[~]-[main]                                                 
+└─> niroshan.exe
+```
 <div valign="middle">
-  <h1><code>>_ NIROSHAN K.</code></h1>
+  
+  <h1><code>>_niroshan.exe</code></h1>
   <h3><code>// ML Engineer · C++ · Python | Art & Music</code></h3>
   <p><em>Building systems where mathematics meets markets.</em></p>
   <a href="https://www.linkedin.com/in/niroshan-k">
@@ -15,10 +27,10 @@
 
 ---
 ```diff
-! [LOCATION]  : Kandy, Sri Lanka
+! [LOCATION]  : Sri Lanka
 + [STATUS]    : CS Undergraduate · Final Year
 # [DOMAIN]    : Quantitative Finance · AI/ML Systems · High-Performance Computing
-- [LANGUAGES]     : Python · C++ ·
+- [LANGUAGES] : Python · C++ ·
 ```
 
 ---
