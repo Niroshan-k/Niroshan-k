@@ -1,6 +1,1 @@
-```diff
-! [LOCATION]  : 127.0.0.1
-+ [STATUS]    : CS Undergraduate · Final Year · University of Staffordshire
-# [LEARNING]    : Quantitative Finance · Cyber Security · ML & AI
-- [LANGUAGES] : Python · C++ · JavaScript · Kotlin ·
-```
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Niroshan-k&theme=0)](https://git-wrapped.com/profiles/Niroshan-k)
